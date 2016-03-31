@@ -1,3 +1,11 @@
+The table below lists which MOVES pollutants are included in the generated runspec files depending on the `POLLUTANTS` option specified. The `POLLUTANTS` option is part of the county-specific control.in file ([example file](https://raw.githubusercontent.com/CEMPD/SMOKE-MOVES/master/inputs/06001/control.in)) and can have any combination of the options:
+
+`OZONE, PM, TOXICS, GHG, METALS`
+
+To generate MOVES output consistent with the pollutant mapping files `pollutant_mapping_AQ_CB05.csv` or `pollutant_mapping_AQ_CB6.csv`, set the `POLLUTANTS` option to `OZONE, PM, GHG`. For the pollutant mapping files `pollutant_mapping_AQ_NATA.csv` or `pollutant_mapping_NEI.csv`, use all of the pollutant options `OZONE, PM, TOXICS, GHG, METALS`.
+
+Entries labeled as "prereq" indicate that the MOVES pollutant is included in the runspec because it is a pre-requisite for one or more of the desired pollutants.
+
 MOVES Pollutant ID | MOVES Pollutant Name | OZONE | PM | TOXICS | GHG | METALS
 --- | --- | --- | --- | --- | --- | ---
 1 | Total Gaseous Hydrocarbons | X | prereq | prereq | prereq | prereq
