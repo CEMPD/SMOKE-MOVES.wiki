@@ -111,11 +111,11 @@ In the `/opt/MOVES2014a/` directory, edit the MOVES configuration files to updat
 File | Parameters
 --- | ---
 MOVESConfiguration.txt | sharedDistributedFolderPath = /opt/MOVES2014a/SharedWork
- | computerIDPath = /opt/MOVES2014a/MOVESComputerID.txt
- | masterFolderPath = /opt/MOVES2014a
+| | computerIDPath = /opt/MOVES2014a/MOVESComputerID.txt
+| | masterFolderPath = /opt/MOVES2014a
 WorkerConfiguration.txt | workFolderPath = /opt/MOVES2014a/WorkerFolder
- | sharedDistributedFolderPath = /opt/MOVES2014a/SharedWork
- | calculatorApplicationPath = /opt/MOVES2014a/calc/go/externalcalculatorgo
+| | sharedDistributedFolderPath = /opt/MOVES2014a/SharedWork
+| | calculatorApplicationPath = /opt/MOVES2014a/calc/go/externalcalculatorgo
 
 Create the file `/opt/MOVES2014a/setenv.csh` based on setenv.bat:
 
