@@ -8,7 +8,7 @@
 
 ## Prerequisites ##
 
-Your Linux machine must have Java installed (version 7 or 8) and MySQL version 5.5 or newer. You'll need to know the MySQL root password and you'll need system root privileges.
+Your Linux machine must have Java installed (version 7 or 8) and MySQL version 5.5 to 5.7. You'll need to know the MySQL root password and you'll need system root privileges.
 
 The EPA provides a Windows installer for MOVES2014a. You'll need access to a Windows machine to run the installer, then transfer the necessary files to your Linux machine.
 
