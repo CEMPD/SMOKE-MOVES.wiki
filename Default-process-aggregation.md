@@ -1,3 +1,5 @@
+Rate per hour and rate per start emission factors are calculated by MOVES when running the rate per vehicle run specs.
+
 MOVES Process ID | MOVES Process Name | Mode | Aggregated Process Code
 --- | --- | --- | ---
 1 | Running Exhaust | rate per distance | 72
